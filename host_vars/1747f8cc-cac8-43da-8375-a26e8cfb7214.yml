@@ -1,6 +1,6 @@
 ---
 subscribed_branch: develop
-playbook_version: 1.6.5
+playbook_version: 1.6.6
 
 gharunner_enabled: true
 gharunner_github_account: lueschem
@@ -10,5 +10,5 @@ gharunner_runner_labels: rpi5
 
 os_image:
   - device_type: pi5-v3-arm64
-    image_name: 2026-09-18-1726-pi5-gitops-trixie-arm64
+    image_name: 2026-12-06-2144-pi5-gitops-btrfs-trixie-arm64
 
