@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Check out the fleet management playbook
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Install jmespath into venv of ansible-core
         run: pipx inject ansible-core jmespath
       - name: Run the fleet management playbook
-        uses: dawidd6/action-ansible-playbook@v4
+        uses: dawidd6/action-ansible-playbook@v9
         with:
           playbook: manage-fleet.yml
           options: --inventory inventory.yml
