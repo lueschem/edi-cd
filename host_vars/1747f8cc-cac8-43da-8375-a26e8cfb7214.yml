@@ -1,6 +1,6 @@
 ---
 subscribed_branch: develop
-playbook_version: 1.6.6
+playbook_version: 1.6.7
 
 gharunner_enabled: true
 gharunner_github_account: lueschem
